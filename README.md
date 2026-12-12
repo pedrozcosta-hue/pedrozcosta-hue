@@ -67,7 +67,7 @@ Projeto acadêmico envolvendo ESP32, interface Nextion e comunicação MQTT.
 
 ### [Biblioteca LED](https://github.com/pedrozcosta-hue/bibliotecaLed)
 
-Biblioteca desenvolvida para Arduino e ESP32, com funções para controlar LEDs, incluindo acionamento, desligamento, piscagem e alternância de estado. Utiliza `millis()` para permitir operações não bloqueantes.
+Biblioteca para controle de LEDs com Arduino e ESP32, utilizando millis() para executar operações não bloqueantes.
 
 ---
 
