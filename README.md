@@ -2,13 +2,11 @@
 
 **Estudante de Desenvolvimento de Sistemas**
 
----
-
-### Sobre mim
+## Sobre mim
 
 Tenho interesse em tecnologia, gosto de resolver problemas e entender como as coisas funcionam. Costumo explorar diferentes ferramentas e colocar ideias em prática através de projetos, sempre buscando aprender algo novo.
 
-### Perfil
+## Perfil
 
 ```csharp
 namespace Portfolio
@@ -40,34 +38,26 @@ namespace Portfolio
 }
 ```
 
-### Tecnologias e ferramentas
+## Tecnologias
 
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,cpp,html,css,js,git,github,vscode,visualstudio,arduino&theme=dark" />
-</p>
+<p><img src="https://skillicons.dev/icons?i=cs,cpp,html,css,js,git,github,vscode,visualstudio,arduino&theme=dark" /></p>
 
-### Projetos
+## Projetos
 
-**Projeto Final MVC**
+### [MusicHUB](https://github.com/pedrozcosta-hue/teste-teste)
 
 Projeto desenvolvido durante meus estudos, envolvendo desenvolvimento de software.
 
-[Repositório](https://github.com/hyopsywan/MusicHub_MVC)
-
-**Projeto Final IHM**
+### [Projeto Final IHM](https://github.com/pedrozcosta-hue/projetoFinalIHM)
 
 Projeto acadêmico envolvendo ESP32, interface Nextion e comunicação MQTT.
 
-[Repositório](https://github.com/pedrozcosta-hue/projetoFinalIHM)
+### [Biblioteca LED](https://github.com/pedrozcosta-hue/bibliotecaLed)
 
-### GitHub Statistics
+Biblioteca desenvolvida para Arduino e ESP32, com funções para controlar LEDs, incluindo
 
-<div align="center">   <img height="160" src="https://github-readme-stats.vercel.app/api?username=pedrozcosta-hue&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" />   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrozcosta-hue&layout=compact&hide_border=true&theme=tokyonight" /> </div>
+Estatísticas
 
-<div align="center">
+<div align="center"><img height="160" src="https://github-readme-stats.vercel.app/api?username=pedrozcosta-hue&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" /><img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrozcosta-hue&layout=compact&hide_border=true&theme=tokyonight" /></div>
 
-"Aquele que move uma montanha começa carregando pequenas pedras."
-
-— Provérbio tradicionalmente atribuído a Confúcio
-
-</div>
+"Aquele que move uma montanha começa carregando pequenas pedras."</div>
