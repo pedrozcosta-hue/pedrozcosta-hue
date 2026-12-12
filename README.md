@@ -62,5 +62,12 @@ Projeto acadêmico envolvendo ESP32, interface Nextion e comunicação MQTT.
 
 ### GitHub Statistics
 
+<div align="center">   <img height="160" src="https://github-readme-stats.vercel.app/api?username=pedrozcosta-hue&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" />   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrozcosta-hue&layout=compact&hide_border=true&theme=tokyonight" /> </div>
+
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=pedrozcosta-hue&show_icons=true&hide
+
+"Aquele que move uma montanha começa carregando pequenas pedras."
+
+— Provérbio tradicionalmente atribuído a Confúcio
+
+</div>
