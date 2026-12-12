@@ -1,88 +1,53 @@
-# 👋 Olá! Eu sou Pedro Costa
+# Pedro Costa
 
-### 🎓 Estudante de Desenvolvimento de Sistemas | 💻 Desenvolvedor em formação
+### Estudante de Desenvolvimento de Sistemas
 
-Sou estudante de **Desenvolvimento de Sistemas**, interessado em tecnologia, programação e desenvolvimento de soluções.
+Olá! Sou estudante de Desenvolvimento de Sistemas e tenho interesse em programação, tecnologia e desenvolvimento de software.
 
-Utilizo este espaço para compartilhar meus projetos, registrar minha evolução como desenvolvedor e explorar novas tecnologias.
+Atualmente estou aprofundando meus conhecimentos em C# e explorando diferentes áreas da programação por meio de projetos acadêmicos e pessoais.
 
----
+### Sobre mim
 
-## 🧑‍💻 Sobre mim
+- 🎓 Técnico em Desenvolvimento de Sistemas.
+- 💻 Estudando C#, C++ e desenvolvimento web.
+- ⚙️ Experiência com ESP32, Nextion e MQTT.
+- 📚 Sempre buscando aprender e colocar novos conhecimentos em prática.
 
-- 🎓 Cursando Técnico em Desenvolvimento de Sistemas.
-- 💻 Estudando programação e desenvolvimento de software.
-- 🧠 Atualmente aprofundando meus conhecimentos em C#.
-- ⚙️ Experiência acadêmica com C++, sistemas embarcados e integração de dispositivos.
-- 🚀 Desenvolvendo projetos acadêmicos e pessoais.
-- 📚 Sempre buscando aprender novas tecnologias e aprimorar minhas habilidades.
-
----
-
-## 🛠️ Tecnologias e ferramentas
-
-### Linguagens de programação
+### Tecnologias
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,cpp,html,css,js" />
+  <img src="https://skillicons.dev/icons?i=cs,cpp,html,css,js,git,github,vscode,visualstudio,arduino" />
 </p>
 
-### Ferramentas e ambientes
+### Projetos
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,arduino" />
-</p>
+**MusicHUB**
 
----
+Projeto desenvolvido durante meus estudos, envolvendo desenvolvimento de software.
 
-## 🚀 Projetos em destaque
+[Repositório](https://github.com/pedrozcosta-hue/teste-teste)
 
-### 🎵 MusicHUB
-Projeto de desenvolvimento de uma plataforma relacionada à música, desenvolvido durante meus estudos.
+**Projeto Final IHM**
 
-🔗 [Visualizar repositório](https://github.com/pedrozcosta-hue/teste-teste)
+Projeto de integração entre ESP32, Nextion e MQTT.
 
-### 🖥️ Projeto Final IHM
-Projeto acadêmico envolvendo ESP32, interface Nextion, comunicação MQTT e integração de dispositivos.
+[Repositório](https://github.com/pedrozcosta-hue/projetoFinalIHM)
 
-🔗 [Visualizar repositório](https://github.com/pedrozcosta-hue/projetoFinalIHM)
-
----
-
-## 📊 GitHub Statistics
+### GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pedrozcosta-hue&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrozcosta-hue&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=pedrozcosta-hue&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrozcosta-hue&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=pedrozcosta-hue&theme=tokyonight&hide_border=true" />
-</p>
+### Contato
 
----
-
-## 🎯 Objetivos
-
-- Aprofundar meus conhecimentos em C# e desenvolvimento de software.
-- Aprimorar minhas habilidades em lógica de programação.
-- Desenvolver projetos cada vez mais completos.
-- Aprender novas tecnologias e ferramentas.
-- Construir um portfólio sólido e evoluir profissionalmente.
-
----
-
-## 📫 Contato
-
-<p>
-  <a href="https://github.com/pedrozcosta-hue">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <!-- Adicione seu LinkedIn quando quiser -->
-</p>
+[GitHub](https://github.com/pedrozcosta-hue)
 
 ---
 
 <p align="center">
-  <i>"A melhor maneira de aprender a programar é construindo."</i>
+  <i>"Aquele que move uma montanha começa carregando pequenas pedras."</i>
+  <br>
+  — Confúcio
 </p>
