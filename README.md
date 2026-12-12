@@ -54,9 +54,7 @@ Projeto desenvolvido durante meus estudos, envolvendo desenvolvimento de softwar
 
 Projeto acadêmico envolvendo ESP32, interface Nextion e comunicação MQTT.
 
-### [Biblioteca LED](https://github.com/p
-
-Biblioteca LED
+### [Biblioteca LED](https://github.com/)
 
 Biblioteca desenvolvida para Arduino e ESP32, com funções para controlar LEDs, incluindo acionamento, desligamento, piscagem e alternância de estado. Utiliza millis() para permitir operações não bloqueantes.
 
