@@ -8,39 +8,18 @@ Tenho interesse em tecnologia, gosto de resolver problemas e entender como as co
 
 ## Perfil
 
-```csharp
-namespace Portfolio
-{
-    public class PedroCosta
-    {
-        public string Curso { get; set; } =
-            "Técnico em Desenvolvimento de Sistemas";
+**PedroCosta**
 
-        public string Foco { get; set; } =
-            "Desenvolvimento de software";
-
-        public string[] Estudando { get; set; } =
-        {
-            "C#",
-            "C++",
-            "Desenvolvimento Web"
-        };
-
-        public string[] Tecnologias { get; set; } =
-        {
-            "Git",
-            "GitHub",
-            "ESP32",
-            "Nextion",
-            "MQTT"
-        };
-    }
-}
-```
+- Curso: Técnico em Desenvolvimento de Sistemas
+- Foco: Desenvolvimento de software
+- Estudando: C#, C++ e Desenvolvimento Web
+- Tecnologias: Git, GitHub, ESP32, Nextion e MQTT
 
 ## Tecnologias
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=cs,cpp,html,css,js,git,github,vscode,visualstudio,arduino&theme=dark](https://skillicons.dev/icons?i=cs,cpp,html,css,js,git,github,vscode,visualstudio,arduino\&theme=dark)" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=cs,cpp,html,css,js,git,github,vscode,visualstudio,arduino&theme=dark](https://skillicons.dev/icons?i=cs,cpp,html,css,js,git,github,vscode,visualstudio,arduino\&theme=dark)" />
+\</p>
 
 ---
 
