@@ -2,13 +2,15 @@
 Estudante de Desenvolvimento de Sistemas
 
 </div>
-{PedroCosta.cs
-namespace Portfolio;
-
-public class PedroCosta
+namespace Portfolio
 {
-    public string Formacao { get; } =
-        "Técnico em Desenvolvimento de Sistemas";
+    public class PedroCosta
+    {
+        public string Nome = "Pedro Costa";
+        public string Curso = "Desenvolvimento de Sistemas";
+        public string Linguagem = "C#";
+    }
+}
 
     public string FocoAtual { get; } =
         "Desenvolvimento de software";
