@@ -48,11 +48,11 @@ namespace Portfolio
 
 ### Projetos
 
-**MusicHUB**
+**Projeto Final MVC**
 
 Projeto desenvolvido durante meus estudos, envolvendo desenvolvimento de software.
 
-[Repositório](https://github.com/pedrozcosta-hue/teste-teste)
+[Repositório](https://github.com/hyopsywan/MusicHub_MVC)
 
 **Projeto Final IHM**
 
