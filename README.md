@@ -6,7 +6,7 @@
 
 ### Sobre mim
 
-Estudante de Desenvolvimento de Sistemas, interessado em programação e tecnologia. Gosto de explorar novas ferramentas, desenvolver projetos e entender como as coisas funcionam por trás do código. Atualmente, meus estudos estão voltados principalmente para C# e desenvolvimento de software.
+Tenho interesse em tecnologia, gosto de resolver problemas e entender como as coisas funcionam. Costumo explorar diferentes ferramentas e colocar ideias em prática através de projetos, sempre buscando aprender algo novo.
 
 ### Perfil
 
