@@ -40,7 +40,9 @@ namespace Portfolio
 
 ## Tecnologias
 
-<p><img src="https://skillicons.dev/icons?i=cs,cpp,html,css,js,git,github,vscode,visualstudio,arduino&theme=dark" /></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,cpp,html,css,js,git,github,vscode,visualstudio,arduino&theme=dark" />
+</p>
 
 ## Projetos
 
@@ -52,12 +54,21 @@ Projeto desenvolvido durante meus estudos, envolvendo desenvolvimento de softwar
 
 Projeto acadêmico envolvendo ESP32, interface Nextion e comunicação MQTT.
 
-### [Biblioteca LED](https://github.com/pedrozcosta-hue/bibliotecaLed)
+### [Biblioteca LED](https://github.com/p
 
-Biblioteca desenvolvida para Arduino e ESP32, com funções para controlar LEDs, incluindo
+Biblioteca LED
+
+Biblioteca desenvolvida para Arduino e ESP32, com funções para controlar LEDs, incluindo acionamento, desligamento, piscagem e alternância de estado. Utiliza millis() para permitir operações não bloqueantes.
 
 Estatísticas
 
-<div align="center"><img height="160" src="https://github-readme-stats.vercel.app/api?username=pedrozcosta-hue&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" /><img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrozcosta-hue&layout=compact&hide_border=true&theme=tokyonight" /></div>
+<div align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=pedrozcosta-hue&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrozcosta-hue&layout=compact&hide_border=true&theme=tokyonight" />
+</div>
 
-"Aquele que move uma montanha começa carregando pequenas pedras."</div>
+<div align="center">
+  <em>"Aquele que move uma montanha começa carregando pequenas pedras."</em>
+  <br />
+  — Confúcio
+</div>
