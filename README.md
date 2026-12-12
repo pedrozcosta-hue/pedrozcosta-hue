@@ -1,4 +1,3 @@
-````markdown
 # Pedro Costa
 
 **Estudante de Desenvolvimento de Sistemas**
@@ -41,18 +40,13 @@ namespace Portfolio
 
 ## Tecnologias
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,cpp,html,css,js,git,github,vscode,visualstudio,arduino&theme=dark" />
-</p>
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=cs,cpp,html,css,js,git,github,vscode,visualstudio,arduino&theme=dark](https://skillicons.dev/icons?i=cs,cpp,html,css,js,git,github,vscode,visualstudio,arduino\&theme=dark)" /> \</p>
 
 ---
 
 ## Estatísticas
 
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=pedrozcosta-hue&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrozcosta-hue&layout=compact&hide_border=true&theme=tokyonight" />
-</div>
+\<div align="center">   \<img height="160" src="[https://github-readme-stats.vercel.app/api?username=pedrozcosta-hue&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github](https://github-readme-stats.vercel.app/api?username=pedrozcosta-hue\&show_icons=true\&hide_border=true\&theme=tokyonight\&rank_icon=github)" />   \<img height="160" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=pedrozcosta-hue&layout=compact&hide_border=true&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=pedrozcosta-hue\&layout=compact\&hide_border=true\&theme=tokyonight)" /> \</div>
 
 ---
 
@@ -72,9 +66,8 @@ Biblioteca desenvolvida para Arduino e ESP32, com funções para controlar LEDs,
 
 ---
 
-<div align="center">
-  <em>"Aquele que move uma montanha começa carregando pequenas pedras."</em>
-  <br />
-  — Confúcio
-</div>
-````
+\<div align="center">
+&#x20; \<em>"Aquele que move uma montanha começa carregando pequenas pedras."\</em>
+&#x20; \<br />
+&#x20; — Confúcio
+\</div>
