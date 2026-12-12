@@ -6,7 +6,7 @@
 
 ### Sobre mim
 
-Atualmente estou concluindo o segundo semestre do curso técnico de Desenvolvimento de Sistemas. Tenho interesse em programação e desenvolvimento de software. Utilizo este espaço para compartilhar projetos acadêmicos e pessoais e acompanhar minha evolução.
+Estudante de Desenvolvimento de Sistemas, interessado em programação e tecnologia. Gosto de explorar novas ferramentas, desenvolver projetos e entender como as coisas funcionam por trás do código. Atualmente, meus estudos estão voltados principalmente para C# e desenvolvimento de software.
 
 ### Perfil
 
