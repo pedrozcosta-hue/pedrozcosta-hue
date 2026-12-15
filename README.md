@@ -57,7 +57,7 @@ namespace Portfolio
 
 ## Projetos
 
-### [MusicHUB](https://github.com/pedrozcosta-hue/teste-teste)
+### [MusicHUB](https://github.com/hyopsywan/MusicHub_MVC)
 
 Projeto desenvolvido durante meus estudos, envolvendo desenvolvimento de software.
 
